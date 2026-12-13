@@ -1,0 +1,72 @@
+/* NINEZX — PS4 DualShock 4 monochrome edit for Gamepad Viewer
+   Load this as the Edit CSS URL over the built-in PlayStation 4 skin. */
+
+/* Main body: dark graphite finish */
+.controller.ds4,
+.controller.ds4.white {
+  filter: grayscale(1) contrast(1.12);
+}
+
+/* Face buttons and D-pad: white surfaces with dark symbols */
+.ds4 .face,
+.ds4.white .face {
+  filter: grayscale(1) brightness(2.35) contrast(1.08);
+}
+.ds4 .face.pressed,
+.ds4.white .face.pressed {
+  filter: grayscale(1) brightness(1.55) contrast(1.25);
+}
+
+.ds4 .button,
+.ds4.white .button {
+  filter: grayscale(1) brightness(1.7) contrast(1.12);
+}
+.ds4 .button.pressed,
+.ds4.white .button.pressed {
+  filter: grayscale(1) brightness(2.15) contrast(1.25);
+}
+
+/* Analog sticks: dark caps with a restrained silver rim */
+.ds4 .stick,
+.ds4.white .stick {
+  filter: grayscale(1) brightness(.78) contrast(1.25);
+}
+.ds4 .stick.pressed,
+.ds4.white .stick.pressed {
+  filter: grayscale(1) brightness(1.15) contrast(1.3);
+}
+
+/* Shoulder buttons and triggers */
+.ds4 .bumper,
+.ds4 .trigger,
+.ds4.white .bumper,
+.ds4.white .trigger {
+  filter: grayscale(1) brightness(.8) contrast(1.2);
+}
+.ds4 .bumper.pressed,
+.ds4 .trigger.pressed,
+.ds4.white .bumper.pressed,
+.ds4.white .trigger.pressed {
+  filter: grayscale(1) brightness(1.35) contrast(1.25);
+}
+
+/* Touchpad and PS button: monochrome */
+.ds4 .touchpad,
+.ds4.white .touchpad {
+  filter: grayscale(1) brightness(.62) contrast(1.35);
+}
+.ds4 .touchpad.pressed,
+.ds4.white .touchpad.pressed {
+  filter: grayscale(1) brightness(1.1) contrast(1.4);
+}
+.ds4 .meta.pressed,
+.ds4.white .meta.pressed {
+  background: rgba(255,255,255,.72) !important;
+  border-radius: 50%;
+}
+
+/* Keep the whole controller strictly monochrome */
+.ds4 *,
+.ds4.white * {
+  -webkit-tap-highlight-color: transparent;
+}
